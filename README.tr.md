@@ -106,7 +106,7 @@ Betik veriyi indirir, eğitim dosyasını yeniden kurar ve tek bir bayt bile far
 | [`anywhere`](docs_over_priors/anywhere), [`modal`](docs_over_priors/modal), [`brev`](docs_over_priors/brev), [`hf_jobs`](docs_over_priors/hf_jobs) | Kendi GPU'nda ya da kiralık bir GPU'da çalıştırmak için |
 | [`competition/artifacts`](competition/artifacts) | Sayıların arkasındaki sonuç dosyaları ve deneylerden önce yazılmış planlar |
 
-Testler: `uv run pytest -n 6`.
+Testler: `uv run pytest -n 6`. Katkı için: [CONTRIBUTING.md](CONTRIBUTING.md) (İngilizce).
 
 ## Sınırlar
 

@@ -106,7 +106,7 @@ The script downloads the data, rebuilds the training file and refuses to start i
 | [`anywhere`](docs_over_priors/anywhere), [`modal`](docs_over_priors/modal), [`brev`](docs_over_priors/brev), [`hf_jobs`](docs_over_priors/hf_jobs) | Run it on your own GPU, or on a rented one |
 | [`competition/artifacts`](competition/artifacts) | The result files behind the numbers, with the plans written before the runs |
 
-Run the tests with `uv run pytest -n 6`.
+Run the tests with `uv run pytest -n 6`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Limits
 
