@@ -1,0 +1,47 @@
+[project]
+name = "docs-over-priors"
+version = "1.0.0"
+description = "A LoRA adapter, its data pipeline and its evaluation: teach a code model to follow the documentation in its prompt instead of the API it memorized."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Emre Öcel" }]
+dependencies = ["pyyaml>=6"]
+
+[project.optional-dependencies]
+hub = ["huggingface_hub"]
+modal = ["modal"]
+pandas = ["numpy", "pandas"]
+
+[project.urls]
+"Project page" = "https://emreocel.com/en/projects/docs-over-priors/"
+Model = "https://huggingface.co/emreocell/docs-over-priors-ministral3-8b-lora"
+Dataset = "https://huggingface.co/datasets/emreocell/docs-over-priors-sft-data"
+
+[dependency-groups]
+# The scorer accepts exactly these NumPy and pandas releases (harness/pandas_surface.py).
+dev = ["pytest>=9,<10", "pytest-xdist>=3.8,<4", "ruff", "numpy==2.5.5", "pandas==2.3.3", "safetensors"]
+
+[tool.pytest.ini_options]
+testpaths = ["docs_over_priors/tests"]
+
+[tool.ruff]
+line-length = 119
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "C4", "SIM"]
+ignore = ["E501", "C420", "SIM905", "UP046"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["docs_over_priors", "halo"]
+
+[tool.ruff.lint.per-file-ignores]
+"docs_over_priors/tests/**" = ["E402", "E741", "B007", "B023", "SIM117"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["docs_over_priors"]

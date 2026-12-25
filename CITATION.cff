@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it.
+title: Docs over Priors
+abstract: A LoRA adapter for Ministral 3 8B that follows the API documentation in its prompt, with its data pipeline, evaluation and measured side effects.
+type: software
+authors:
+  - given-names: Emre
+    family-names: Öcel
+license: Apache-2.0
+url: https://emreocel.com/en/projects/docs-over-priors/
+date-released: 2026-12-10
