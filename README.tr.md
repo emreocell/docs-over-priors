@@ -9,7 +9,8 @@
 <p align="center">
   <a href="https://huggingface.co/emreocell/docs-over-priors-ministral3-8b-lora"><img src="https://img.shields.io/badge/model-Hugging_Face-2b5fe0?style=flat-square&labelColor=0b0e14&logo=huggingface&logoColor=white" alt="Model on Hugging Face"></a>
   <a href="https://huggingface.co/datasets/emreocell/docs-over-priors-sft-data"><img src="https://img.shields.io/badge/dataset-6%2C979_rows-2b5fe0?style=flat-square&labelColor=0b0e14&logo=huggingface&logoColor=white" alt="Dataset: 6,979 rows"></a>
-  <a href="https://emreocel.com/en/projects/docs-over-priors/"><img src="https://img.shields.io/badge/project-page-2b5fe0?style=flat-square&labelColor=0b0e14" alt="Project page"></a>
+  <a href="https://emreocel.com/projeler/docs-over-priors/"><img src="https://img.shields.io/badge/write--up-emreocel.com-2b5fe0?style=flat-square&labelColor=0b0e14" alt="Write-up on emreocel.com"></a>
+  <a href="https://docs-over-priors.lovable.app"><img src="https://img.shields.io/badge/site-lovable.app-2b5fe0?style=flat-square&labelColor=0b0e14" alt="Project site on lovable.app"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-2b5fe0?style=flat-square&labelColor=0b0e14" alt="License: Apache 2.0"></a>
 </p>
 

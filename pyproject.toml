@@ -16,6 +16,7 @@ pandas = ["numpy", "pandas"]
 
 [project.urls]
 "Project page" = "https://emreocel.com/en/projects/docs-over-priors/"
+Website = "https://docs-over-priors.lovable.app"
 Model = "https://huggingface.co/emreocell/docs-over-priors-ministral3-8b-lora"
 Dataset = "https://huggingface.co/datasets/emreocell/docs-over-priors-sft-data"
 
